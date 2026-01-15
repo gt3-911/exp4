@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="style4.css"/>
+</head>
+<body>
+    <table>
+        <caption>Registration Form</caption>
+        <form>
+            <tr>
+                <th>Name : </th>
+                <td><input type="text" name="name" required></td>
+            </tr>
+            <tr>
+                <th>Email : </th>
+                <td><input type="email" name="email" required></td>
+            </tr>
+            <tr>
+                <th>Phone Number</th>
+                <td><input type="tel" name="phone" required></td>
+            </tr>
+            <tr>
+                <th>Date of Trip</th>
+                <td><input type="date" name="tripdate" required></td>
+            </tr>
+            <tr>
+                <th>Destination</th>
+                <td>
+                    <select name="destination">
+                        <option value="Select Destination">Select Destination</option>
+                        <option value="Manali">Manali</option>
+                        <option value="Kedarnath">Kedarnath</option>
+                        <option value="BLR">BLR</option>
+                        <option value="KSR">KSR</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <th>Mode of Transport</th>
+                <td>
+                    <input type="checkbox" name="Transport" value="Bus">Bus
+                    <input type="checkbox" name="Transport" value="Train">Train
+                </td>
+            </tr>
+            <tr>
+                <th>Payment Method</th>
+                <td>
+                    <input type="radio" name="payment" value="Credit Card">Credit Card
+                    <input type="radio" name="payment" value="Debit Card">Debit Card
+                    <input type="radio" name="payment" value="Net Banking">Net Banking
+                </td>
+            </tr>
+            <tr>
+                <th>Upload Image</th>
+                <td><input type="file" name="imageupload"></td>
+            </tr>
+            <tr>
+                <span><th><input type="submit" value="Submit" style="background-color: red; color: white; padding: 10px;"></th></span>
+                <span><th><input type="reset" value="CLEAR" style="background-color: greenyellow; padding: 10px;"></th></span>
+            </tr>
+            <tr>
+                <th colspan="2">NAME - 5X - Batch X</th>
+            </tr>
+        </form>
+    </table>
+</body>
+</html>

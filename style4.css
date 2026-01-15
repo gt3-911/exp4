@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 20px;
+    align-items: center;
+
+}
+table{
+    border: solid 1pt black;
+    padding: 20px;
+    margin: auto;
+}
+table th{
+    border: solid 1pt black;
+    padding: 5px;
+    margin: 5px;
+    background-color: lightgray;
+}
+table td{
+    border: solid 1pt black;
+    padding: 5px;
+    margin: 5px;
+    background-color: lightyellow;
+}
+caption{
+    font-size: 20pt;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+span{
+    color: blue;
+    font-weight: bold;
+}
+th{
+    color: red;
+}
